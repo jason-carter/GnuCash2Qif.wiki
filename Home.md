@@ -1,5 +1,9 @@
 Welcome to the GnuCash2Qif wiki!
 
+## Next steps
+This is an ordered list of functionality I wish to add or tasks I need to :
+
+* 
 
 ## Longer-term Possibilities
 These ideas interest me so I might explore them later once this project is mature enough:
